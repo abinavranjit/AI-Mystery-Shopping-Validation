@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+*.xlsx
+*.xls
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+real_data/

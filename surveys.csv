@@ -1,0 +1,4 @@
+Survey ID_1,Questions,Rating,Text,Shopper Name,Branch
+1001,Did the SE ask for your contact details?,3,Asked for all contact information,Sample Shopper A,Sample Branch 1
+1002,Did the SE offer or talk about any finance options?,3,Discussed finance,Sample Shopper B,Sample Branch 2
+1003,Did the SE provide you with a quote ? Or atleast an idea of the price?,0,No quote,Sample Shopper C,Sample Branch 3
